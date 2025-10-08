@@ -1,0 +1,9 @@
+1. Need to build a webiste for an IoT product, BDCOM Environment Monitoring System (EMS), which is an advanced solution designed to provide real-time tracking and analysis of critical environmental parameters such as smoke, temperature, humidity, voltage, amperage, frequency, and fluid presence. Users can access real-time data through an intuitive web application and mobile app, featuring interactive dashboards and comprehensive reports. It ensures seamless monitoring, safety, and compliance, helping businesses mitigate risks and maintain optimal working conditions.
+2. Basic idea on the website ca be find in the file BDCOM_EMS_Website_Document.docx
+3. Moreover, there are some information at https://bdcom.com/s-iot-robotics.html
+4. The website must be developed in Laravel 12, Liveware, tetailwindcss, Javascript. 
+5. The website will have two parts:
+    a) visitor part, where any visitor may browse around without any aythentication check.
+    b) Admin panel, admins will enter with their credentials and create/manage content.
+6. The website must be responsive.
+7. The theme of the website will be of light color. 
